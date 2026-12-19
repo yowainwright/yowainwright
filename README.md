@@ -1,6 +1,8 @@
 Hello!
 
 I love making things.<br>
+I am currently contributing to [koajs](https://github.com/koajs). I work [JSPM](https://github.com/jspm/) as well. 
+
 Here are some things I've contributed to the community.
 
 | name | description | downloads | website |
