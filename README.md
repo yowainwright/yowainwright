@@ -1,7 +1,7 @@
 Hello!
 
-I love making things.<br>
-I am currently contributing to [koajs](https://github.com/koajs). I work [JSPM](https://github.com/jspm/) as well. 
+I have always loved making things. This desire has brought me to software where I enjoy crafting best possible solution given the product and tools available.<br>
+I am currently contributing to heavily [koajs](https://github.com/koajs). I sometimes get to work with an awesome group of engineers on [JSPM](https://github.com/jspm/). 
 
 Here are some things I've contributed to the community.
 
